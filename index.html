@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanji Du (杜瀚吉) — ML Systems &amp; AI Infrastructure</title>
+  <meta name="description" content="Academic homepage of Hanji Du (杜瀚吉). Research in ML Systems, GPU Kernels, Inference Scheduling, and Exact Intermediate-State Reuse." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="#top">
+        <span data-en="Hanji Du" data-zh="杜瀚吉">Hanji Du</span>
+      </a>
+      <div class="nav-links">
+        <a href="#publications"><span data-en="Publications" data-zh="已发表论文">Publications</span></a>
+        <a href="#experience"><span data-en="Experience" data-zh="经历">Experience</span></a>
+        <a href="#service"><span data-en="Open Source" data-zh="开源与竞赛">Open Source</span></a>
+        <button id="lang-toggle" class="icon-btn" type="button" aria-label="Toggle language">中文</button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero / Bio -->
+    <section class="hero">
+      <div class="hero-main">
+        <h1>
+          <span class="name-primary" data-en="Hanji Du" data-zh="杜瀚吉">Hanji Du</span>
+          <span class="name-alt" data-en="杜瀚吉" data-zh="Hanji Du">杜瀚吉</span>
+        </h1>
+        <p class="affiliation">
+          <span data-en="B.Econ. (Honors) Candidate, Minor in Applied Statistics · Shanghai University of International Business and Economics (SUIBE), exp. 2028"
+                data-zh="上海对外经贸大学（SUIBE）经济学（创新实验班）本科，辅修应用统计学 · 预计 2028 年毕业">
+            B.Econ. (Honors) Candidate, Minor in Applied Statistics · Shanghai University of International Business and Economics (SUIBE), exp. 2028
+          </span>
+        </p>
+        <p class="affiliation-sub">
+          <span data-en="Research Intern, ATOM Lab, Institute for AI Industry Research (AIR), Tsinghua University"
+                data-zh="清华大学智能产业研究院（AIR）ATOM 实验室 · 科研实习生">
+            Research Intern, ATOM Lab, Institute for AI Industry Research (AIR), Tsinghua University
+          </span>
+        </p>
+        <div class="bio-text">
+          <p data-en="I work on machine learning systems and AI infrastructure, focusing on turning mathematical invariants into practical, hardware-aware execution engines. My research spans inference scheduling, exact intermediate-state reuse, GPU operator optimization (CUDA / Triton), and microarchitectural efficiency."
+             data-zh="我的研究聚焦于机器学习系统（ML Systems）与 AI 基础设施，关注如何将数学结构与不变量转化为面向硬件的高效执行引擎。研究主题涵盖推理调度、中间状态精确复用、GPU 算子优化（CUDA / Triton）与体系结构级效率优化。">
+            I work on machine learning systems and AI infrastructure, focusing on turning mathematical invariants into practical, hardware-aware execution engines. My research spans inference scheduling, exact intermediate-state reuse, GPU operator optimization (CUDA / Triton), and microarchitectural efficiency.
+          </p>
+        </div>
+        <div class="links-row">
+          <a href="mailto:aodex@foxmail.com">Email</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/Hanjidu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="sep">/</span>
+          <span class="meta-inline" data-en="Shanghai, China" data-zh="中国 · 上海">Shanghai, China</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section class="section compact">
+      <div class="interests">
+        <span class="label" data-en="Research Interests" data-zh="研究兴趣">Research Interests</span>
+        <ul class="tag-list">
+          <li data-en="ML Systems" data-zh="机器学习系统">ML Systems</li>
+          <li data-en="Inference Scheduling &amp; KV Reuse" data-zh="推理调度与 KV 复用">Inference Scheduling &amp; KV Reuse</li>
+          <li data-en="GPU Kernels (CUDA / Triton)" data-zh="GPU 算子 (CUDA / Triton)">GPU Kernels (CUDA / Triton)</li>
+          <li data-en="Causal Video &amp; Foundation Model Efficiency" data-zh="因果视频与基础模型效率">Causal Video &amp; Foundation Model Efficiency</li>
+          <li data-en="Geometric Representation &amp; Retrieval" data-zh="几何表征与结构化检索">Geometric Representation &amp; Retrieval</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications (Published / Accepted Only) -->
+    <section id="publications" class="section">
+      <div class="section-head">
+        <h2 data-en="Publications" data-zh="已发表及录用论文">Publications</h2>
+        <span class="section-note" data-en="Accepted &amp; published papers only" data-zh="仅列出已发表及正式录用论文">Accepted &amp; published papers only</span>
+      </div>
+
+      <ol class="pub-list">
+        <!-- ICLR 2027 - Scheduling -->
+        <li class="pub-item">
+          <div class="pub-meta-col">
+            <span class="venue-badge">ICLR 2027</span>
+            <span class="role-note" data-en="First Author" data-zh="第一作者">First Author</span>
+          </div>
+          <div class="pub-body-col">
+            <h3 class="pub-title">
+              <a href="https://openreview.net/forum?id=a95I5CUxpn" target="_blank" rel="noopener noreferrer">
+                Scheduling Shared-Prefix Decoding with Unknown Output Lengths
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Hanji Du</strong>, Ao Sheng, Shuaiyu Jin, Feiyu Wang
+            </p>
+            <p class="pub-desc"
+               data-en="Proves that ignoring prefix sharing can worsen total completion time by Ω(k) under k concurrent requests. Proposes a 76/3-competitive Geometric Slicing scheduler for unknown output lengths, enabling immediate post-prefill KV-cache sharing in TGI with 1.43× and 1.95× burst makespan speedups under constrained GPU memory."
+               data-zh="证明忽视前缀共享在 k 个并发请求下会导致 Ω(k) 总完成时间恶化；提出面向未知输出长度的 76/3-竞争比几何切片调度算法（Geometric Slicing）。在显存受限的 TGI 引擎中预填充结束后即共享前缀 KV 缓存，合成与自然语言突发请求整批处理分别加速 1.43× 和 1.95×。">
+              Proves that ignoring prefix sharing can worsen total completion time by Ω(k) under k concurrent requests. Proposes a 76/3-competitive Geometric Slicing scheduler for unknown output lengths, enabling immediate post-prefill KV-cache sharing in TGI with 1.43× and 1.95× burst makespan speedups under constrained GPU memory.
+            </p>
+            <div class="pub-actions">
+              <a href="https://openreview.net/forum?id=a95I5CUxpn" target="_blank" rel="noopener noreferrer">OpenReview</a>
+              <button class="bib-toggle" type="button" data-target="bib-prefix">BibTeX</button>
+            </div>
+            <pre id="bib-prefix" class="bibtex" hidden><code>@inproceedings{du2027sharedprefix,
+  title     = {Scheduling Shared-Prefix Decoding with Unknown Output Lengths},
+  author    = {Du, Hanji and Sheng, Ao and Jin, Shuaiyu and Wang, Feiyu},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=a95I5CUxpn}
+}</code><button class="copy-btn" type="button" data-copy="bib-prefix">Copy</button></pre>
+          </div>
+        </li>
+
+        <!-- ICLR 2027 - ClipStore -->
+        <li class="pub-item">
+          <div class="pub-meta-col">
+            <span class="venue-badge">ICLR 2027</span>
+            <span class="role-note" data-en="First Author" data-zh="第一作者">First Author</span>
+          </div>
+          <div class="pub-body-col">
+            <h3 class="pub-title">
+              <a href="https://openreview.net/forum?id=CBZwWadNFf" target="_blank" rel="noopener noreferrer">
+                Bitwise-Identical Latent Reuse for Causal Video Encoders
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Hanji Du</strong>, Changyuan Chen
+            </p>
+            <p class="pub-desc"
+               data-en="Introduces ClipStore, formalizing layer-wise temporal receptive-field and sampling-phase dependencies in causal video encoders (Wan2.1, CogVideoX). Builds a memory-budget-aware multi-depth cache executor and rolling GPU buffer planner achieving 2.52× and 2.39× cache construction speedups (21.9% / 31.9% fewer intermediate bytes) with bitwise-identical outputs."
+               data-zh="提出 ClipStore，形式化推导因果视频编码器（Wan2.1、CogVideoX）中逐层的时间感受野与采样相位依赖；构建显存预算感知的多深度缓存执行器与滚动 GPU 缓冲区规划器，在逐比特还原独立编码输出的前提下，缓存构建分别加速 2.52× 和 2.39×，中间特征字节减少 21.9% / 31.9%。">
+              Introduces ClipStore, formalizing layer-wise temporal receptive-field and sampling-phase dependencies in causal video encoders (Wan2.1, CogVideoX). Builds a memory-budget-aware multi-depth cache executor and rolling GPU buffer planner achieving 2.52× and 2.39× cache construction speedups (21.9% / 31.9% fewer intermediate bytes) with bitwise-identical outputs.
+            </p>
+            <div class="pub-actions">
+              <a href="https://openreview.net/forum?id=CBZwWadNFf" target="_blank" rel="noopener noreferrer">OpenReview</a>
+              <button class="bib-toggle" type="button" data-target="bib-clipstore">BibTeX</button>
+            </div>
+            <pre id="bib-clipstore" class="bibtex" hidden><code>@inproceedings{du2027clipstore,
+  title     = {Bitwise-Identical Latent Reuse for Causal Video Encoders},
+  author    = {Du, Hanji and Chen, Changyuan},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=CBZwWadNFf}
+}</code><button class="copy-btn" type="button" data-copy="bib-clipstore">Copy</button></pre>
+          </div>
+        </li>
+
+        <!-- ICML 2026 - Chiral Symmetry Breaking -->
+        <li class="pub-item">
+          <div class="pub-meta-col">
+            <span class="venue-badge">ICML 2026</span>
+            <span class="role-note" data-en="Sole Author" data-zh="独立作者">Sole Author</span>
+          </div>
+          <div class="pub-body-col">
+            <h3 class="pub-title">
+              <a href="https://proceedings.mlr.press/v306/du26a.html" target="_blank" rel="noopener noreferrer">
+                Chiral Symmetry Breaking in Transformers: A Group-Equivariant Framework for Addressing the Reversal Curse via Adjoint Manifold Mappings
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Hanji Du</strong>
+            </p>
+            <p class="pub-desc"
+               data-en="Formulates the reversal curse as a latent representation access bottleneck. Aligns subject–object subspaces via isometric Householder reflections, replacing O(n·d²) autoregressive decoding with O(d) structured retrieval to achieve 65.07% accuracy on Fact-Inv-300 and a 3.18× inference speedup."
+               data-zh="将“反转诅咒”形式化为潜空间表征访问瓶颈；通过等距 Householder 反射对齐主语与宾语表征子空间，以 O(d) 结构化反向检索替代 O(n·d²) 自回归解码，在 Fact-Inv-300 测试集上取得 65.07% 准确率并实现 3.18× 推理加速。">
+              Formulates the reversal curse as a latent representation access bottleneck. Aligns subject–object subspaces via isometric Householder reflections, replacing O(n·d²) autoregressive decoding with O(d) structured retrieval to achieve 65.07% accuracy on Fact-Inv-300 and a 3.18× inference speedup.
+            </p>
+            <div class="pub-actions">
+              <a href="https://proceedings.mlr.press/v306/du26a.html" target="_blank" rel="noopener noreferrer">PMLR</a>
+              <a href="https://github.com/Hanjidu/chiral-air-reference" target="_blank" rel="noopener noreferrer">Code</a>
+              <button class="bib-toggle" type="button" data-target="bib-chiral">BibTeX</button>
+            </div>
+            <pre id="bib-chiral" class="bibtex" hidden><code>@inproceedings{du2026chiral,
+  title     = {Chiral Symmetry Breaking in Transformers: A Group-Equivariant Framework for Addressing the Reversal Curse via Adjoint Manifold Mappings},
+  author    = {Du, Hanji},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  volume    = {306},
+  year      = {2026},
+  url       = {https://proceedings.mlr.press/v306/du26a.html}
+}</code><button class="copy-btn" type="button" data-copy="bib-chiral">Copy</button></pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section">
+      <div class="section-head">
+        <h2 data-en="Experience &amp; Education" data-zh="经历与教育背景">Experience &amp; Education</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-row">
+          <div class="timeline-date">2026 – <span data-en="Present" data-zh="至今">Present</span></div>
+          <div class="timeline-body">
+            <h3 data-en="Institute for AI Industry Research (AIR), Tsinghua University" data-zh="清华大学智能产业研究院（AIR）">Institute for AI Industry Research (AIR), Tsinghua University</h3>
+            <p class="muted" data-en="Research Intern · ATOM Lab (Advisor: Prof. Yanyan Lan) · Beijing, China"
+               data-zh="科研实习生 · ATOM 实验室（导师：兰艳艳教授） · 北京">
+              Research Intern · ATOM Lab (Advisor: Prof. Yanyan Lan) · Beijing, China
+            </p>
+          </div>
+        </div>
+        <div class="timeline-row">
+          <div class="timeline-date">2024 – 2028</div>
+          <div class="timeline-body">
+            <h3 data-en="Shanghai University of International Business and Economics (SUIBE)" data-zh="上海对外经贸大学（SUIBE）">Shanghai University of International Business and Economics (SUIBE)</h3>
+            <p class="muted" data-en="B.Econ. (Honors Program), Minor in Applied Statistics · First-Class Scholarship · Shanghai, China"
+               data-zh="经济学（创新实验班）本科，辅修应用统计学 · 校一等奖学金、优秀学生干部 · 上海">
+              B.Econ. (Honors Program), Minor in Applied Statistics · First-Class Scholarship · Shanghai, China
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source & Competitions -->
+    <section id="service" class="section">
+      <div class="section-head">
+        <h2 data-en="Open Source &amp; Competitions" data-zh="开源贡献与竞赛">Open Source &amp; Competitions</h2>
+      </div>
+      <ul class="simple-list">
+        <li>
+          <span class="badge-merged" data-en="Merged" data-zh="已合入">Merged</span>
+          <a href="https://github.com/sgl-project/SpecForge/pull/1222" target="_blank" rel="noopener noreferrer"><strong>sgl-project/SpecForge #1222</strong></a>
+          <span class="muted"> — <span data-en="Nov 2026 · Validated producer watermarks during launch planning and unified dispatch-window calculation in disaggregated 8-GPU training." data-zh="2026 年 11 月 · 将 8 卡分离式训练的 producer watermark 校验提前至规划阶段，统一任务分发窗口计算逻辑。">Nov 2026 · Validated producer watermarks during launch planning and unified dispatch-window calculation in disaggregated 8-GPU training.</span></span>
+        </li>
+        <li>
+          <span class="badge-award" data-en="5/5 Passed" data-zh="5/5 全过">5/5 Passed</span>
+          <strong data-en="IQuest LLM Performance Optimization Challenge" data-zh="九坤投资大模型性能优化挑战赛">IQuest LLM Performance Optimization Challenge</strong>
+          <span class="muted"> — <span data-en="Nov 2026 · NVIDIA H20 / Hopper (4702.61 pts): optimized bitwise-identical GQA (6.92× split-KV decode at 64K), sparse attention indexer (2.54×), and fused FP8 E4M3 MoE WGMMA kernels (7.26×)." data-zh="2026 年 11 月 · NVIDIA H20 / Hopper（4702.61 分）：优化逐位一致 GQA（64K split-KV 解码 6.92×）、稀疏注意力索引（2.54×）及融合 FP8 E4M3 MoE WGMMA 算子（7.26×）。">Nov 2026 · NVIDIA H20 / Hopper (4702.61 pts): optimized bitwise-identical GQA (6.92× split-KV decode at 64K), sparse attention indexer (2.54×), and fused FP8 E4M3 MoE WGMMA kernels (7.26×).</span></span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Hanji Du</span>
+      <span data-en="Last updated: Dec 2026" data-zh="最后更新：2026 年 12 月">Last updated: Dec 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
