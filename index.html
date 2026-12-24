@@ -18,6 +18,7 @@
       </a>
       <div class="nav-links">
         <a href="#publications"><span data-en="Publications" data-zh="已发表论文">Publications</span></a>
+        <a href="#projects"><span data-en="Projects" data-zh="项目">Projects</span></a>
         <a href="#experience"><span data-en="Experience" data-zh="经历">Experience</span></a>
         <a href="#service"><span data-en="Open Source" data-zh="开源与竞赛">Open Source</span></a>
         <button id="lang-toggle" class="icon-btn" type="button" aria-label="Toggle language">中文</button>
@@ -188,6 +189,30 @@
           </div>
         </li>
       </ol>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2 data-en="Projects" data-zh="项目">Projects</h2>
+      </div>
+      <article class="project">
+        <a class="project-img" href="2087/"><img src="2087/img/street.jpg" width="1600" height="900" loading="lazy" alt="A rain-wet street at dusk in Shanghai 2087" /></a>
+        <div class="project-head">
+          <h3 class="pub-title"><a href="2087/"><span data-en="Shanghai 2087: a city generated in the browser" data-zh="《2087 上海》：在浏览器里现场生成的城市">Shanghai 2087: a city generated in the browser</span></a></h3>
+        </div>
+        <p class="pub-desc" data-en="An explorable city of 17 × 18 blocks, grown out of a pen drawing of mine. Nothing about the city is downloaded as a model. The browser builds it from code as you walk, drive or fly, which turns a game into a systems problem of memory limits, prefetching and tail latency." data-zh="一座 17 × 18 个街区、可以自由探索的城市，由我的一张钢笔手稿延展而来。城市本身不需要下载任何模型，浏览器在你走路、开车、飞行的同时用代码把它造出来。一款游戏因此成了一道系统题：显存有限，数据要提前到位，尾延迟决定体验。">An explorable city of 17 × 18 blocks, grown out of a pen drawing of mine. Nothing about the city is downloaded as a model. The browser builds it from code as you walk, drive or fly, which turns a game into a systems problem of memory limits, prefetching and tail latency.</p>
+        <ul class="project-points">
+          <li data-en="Vertices are quantised as they are written into pooled buffers. Generating 8.03M vertices drops from 4678 to 857 ms, with bit-identical geometry." data-zh="顶点写入缓冲池的同时完成量化，生成 803 万个顶点从 4678 毫秒降到 857 毫秒，几何逐位一致。">Vertices are quantised as they are written into pooled buffers. Generating 8.03M vertices drops from 4678 to 857 ms, with bit-identical geometry.</li>
+          <li data-en="Geometry works as a tiered cache, with facades resident only in view. Memory drops from 894 to 242 MB." data-zh="几何按分级缓存管理，立面只在视野内驻留，内存从 894 MB 降到 242 MB。">Geometry works as a tiered cache, with facades resident only in view. Memory drops from 894 to 242 MB.</li>
+          <li data-en="Blocks on the predicted path are built early, a few milliseconds per frame. At 75 m/s, p99 frame work drops from 378 to 30 ms." data-zh="沿预测路径提前造街区，每帧只花几毫秒，75 m/s 行进时 p99 从 378 毫秒降到 30 毫秒。">Blocks on the predicted path are built early, a few milliseconds per frame. At 75 m/s, p99 frame work drops from 378 to 30 ms.</li>
+          <li data-en="A 4.5M-parameter int8 language model with a KV cache runs in the page and answers for the passers-by." data-zh="一个 450 万参数、int8 量化、带 KV 缓存的语言模型就在网页里运行，替路人开口说话。">A 4.5M-parameter int8 language model with a KV cache runs in the page and answers for the passers-by.</li>
+        </ul>
+        <div class="pub-actions">
+          <a href="shanghai2087/"><span data-en="Play" data-zh="开始玩">Play</span></a>
+          <a href="2087/"><span data-en="About the project" data-zh="了解这个项目">About the project</span></a>
+        </div>
+      </article>
     </section>
 
     <!-- Experience & Education -->
